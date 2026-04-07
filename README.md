@@ -412,6 +412,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Keycloak_Logo.png" height="14"/> [Keycloak](https://github.com/ChristophEnglisch/keycloak-model-context-protocol) - MCP server implementation for managing Keycloak users, groups, and realms using natural language queries.
 
+- 🛡️ [ZKProofport](https://github.com/zkproofport/proofport-ai) - Zero-knowledge proof generation MCP server. Lets AI agents prove identity claims (Coinbase KYC, Country, Google OIDC, Workspace, MS 365) without revealing personal information. AWS Nitro Enclave TEE proving, ERC-8004 registered, x402 USDC payments on Base. NPM: `@zkproofport-ai/mcp`.
+
 <br />
 
 ## 🔗 <a name="aggregators"></a>Aggregators
